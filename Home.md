@@ -20,6 +20,6 @@ source of data: WSJ Market Data Center
 ### Process: 
 The **myPage** class is used to pull, manipulate and write data from the website to the excel spreadsheet. 
 
-![](https://imgur.com/a/zpMA0)
+![Class Card](https://imgur.com/a/zpMA0) https://imgur.com/a/zpMA0
 
-![](https://imgur.com/a/X8M2W)
+![Class Process](https://imgur.com/a/X8M2W) https://imgur.com/a/X8M2W
